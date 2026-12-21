@@ -218,6 +218,7 @@ const en = {
     announcing: 'Announcing…',
     bornOn: (when: string, _sex: Sex) => `Born ${when}`,
     editBirth: 'Edit the birth details',
+    // unslop-anything-ignore welcome-back: welcoming the newborn is the announcement.
     birthDialogTitle: (name: string, _sex: Sex) => (name ? `Welcome, ${name}` : 'Welcome, little one'),
     birthDialogDescription:
       'Share the first details. Announcing switches your page to the Birth details and sends a notification to everyone subscribed. Your other changes stay on the page, for you to save.',

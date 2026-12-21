@@ -84,18 +84,15 @@ export function HomeDeck({ cards, copy }: { cards: DeckCard[]; copy: DeckCopy })
             return null;
           }
           return (
-            // biome-ignore lint/performance/noImgElement: the pictures are pre-sized WebP files in public/.
-            <img
+            <span
               key={card.slug}
               className={styles.card}
               data-place={place}
               style={{ '--place': place } as CSSProperties}
-              src={card.src}
-              alt=""
-              draggable={false}
-              width={780}
-              height={1280}
-            />
+            >
+              {/* biome-ignore lint/performance/noImgElement: the pictures are pre-sized WebP files in public/. */}
+              <img className={styles.picture} src={card.src} alt="" draggable={false} width={780} height={1280} />
+            </span>
           );
         })}
       </div>

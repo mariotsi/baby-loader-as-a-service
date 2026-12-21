@@ -61,6 +61,7 @@
 
 /* The title takes focus only when the dialog opens, and pressing it does nothing, so it shows no ring. */
 .title:focus {
+  /* unslop-anything-ignore focus-removed */
   outline: none;
 }
 

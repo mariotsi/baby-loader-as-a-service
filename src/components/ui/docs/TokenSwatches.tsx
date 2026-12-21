@@ -67,6 +67,7 @@ export function FontTable() {
               style={{ fontFamily: font.display.cssStack, fontWeight: font.display.weight }}
               className={styles.display}
             >
+              {/* unslop-anything-ignore welcome-back: a sample of the Birth dialog's title. */}
               Welcome, Emma
             </p>
             <p style={{ fontFamily: font.body.cssStack, fontWeight: font.body.weight }}>

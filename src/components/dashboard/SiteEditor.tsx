@@ -283,6 +283,7 @@ export function SiteEditor({
                   optional
                 >
                   {({ lang, value, onChange }) => (
+                    // unslop-anything-ignore placeholder-label: PerLanguageField's Field labels it.
                     <Input
                       lang={lang}
                       value={value}
@@ -616,6 +617,7 @@ function MilestonesCard({
                     errors={errorsPerLanguage(`milestones.${i}.label`)}
                   >
                     {({ lang, value, onChange: setText }) => (
+                      // unslop-anything-ignore placeholder-label: PerLanguageField's Field labels it.
                       <Input
                         lang={lang}
                         value={value}

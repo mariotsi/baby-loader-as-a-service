@@ -14,10 +14,10 @@
 .card {
   grid-area: 1 / 1;
   display: block;
-  width: 100%;
-  height: auto;
+  overflow: hidden;
   border: var(--border-width) solid var(--color-border);
   border-radius: var(--radius-lg);
+  background: var(--color-surface);
   box-shadow: var(--shadow-lg);
   z-index: calc(10 - var(--place));
   transform: translate(calc(var(--place) * 0.75rem), calc(var(--place) * 0.5rem)) rotate(calc(var(--place) * 2deg))
@@ -26,6 +26,18 @@
   transition:
     transform var(--duration-slow) var(--ease-out),
     opacity var(--duration-slow) var(--ease-out);
+}
+
+.picture {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: filter var(--duration-slow) var(--ease-out);
+}
+
+/* The cards behind show only their edges, which cut through a line of text: blurred inside a sharp frame, they read as more pages, not as a clipped sentence. */
+.card:not([data-place="0"], [data-place="-1"]) .picture {
+  filter: blur(3px);
 }
 
 .card[data-place="-1"] {

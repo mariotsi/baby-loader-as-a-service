@@ -130,6 +130,7 @@ export function isEmoji(value: unknown): value is Emoji {
 }
 
 /** What a new Milestone starts with, until the Owner picks its own emoji. */
+// unslop-anything-ignore sparkle-icon: an emoji the Owner replaces, not an AI marker.
 export const DEFAULT_MILESTONE_EMOJI = emojiSchema.parse('✨');
 
 /** What the Site icon starts with when the Owner swaps the loading baby for an emoji. */

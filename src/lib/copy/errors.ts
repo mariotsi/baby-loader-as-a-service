@@ -8,7 +8,7 @@ import type { RouteErrorCode } from '../routeError.ts';
  * `errorText.ts` decides which entry an error gets.
  */
 const en = {
-  generic: 'Something went wrong.',
+  generic: 'That did not go through. Try again in a moment.',
   route: {
     rateLimited: 'Too many attempts, try again in a minute.',
     invalidEmail: 'Enter a valid email address.',
@@ -94,7 +94,7 @@ const en = {
 export type ErrorsCopy = typeof en;
 
 const it: ErrorsCopy = {
-  generic: 'Qualcosa è andato storto.',
+  generic: 'Non è andato a buon fine. Riprova tra poco.',
   route: {
     rateLimited: 'Troppi tentativi, riprova tra un minuto.',
     invalidEmail: 'Inserisci un indirizzo email valido.',

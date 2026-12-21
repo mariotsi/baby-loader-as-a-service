@@ -85,6 +85,7 @@ export function ComponentSheet({ headingLevel = 2, themeName }: { headingLevel?:
         {pageDialogOpen ? (
           <FullPageDialog
             open
+            // unslop-anything-ignore welcome-back: the Birth dialog's own title.
             title="Welcome, Emma"
             description="Share the first details. Announcing saves your other changes too."
             closeLabel="Close without saving"
