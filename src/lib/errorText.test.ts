@@ -19,10 +19,10 @@ test('a route error code reads in the page’s language', () => {
 });
 
 test('anything that is not a known code reads as the generic error', () => {
-  expect(routeErrorText(undefined, 'en')).toBe('Something went wrong.');
-  expect(routeErrorText('Not found.', 'it')).toBe('Qualcosa è andato storto.');
-  expect(routeErrorText({ code: 'nope' }, 'en')).toBe('Something went wrong.');
-  expect(routeErrorText({ code: 'toString' }, 'en')).toBe('Something went wrong.');
+  expect(routeErrorText(undefined, 'en')).toBe('That did not go through. Try again in a moment.');
+  expect(routeErrorText('Not found.', 'it')).toBe('Non è andato a buon fine. Riprova tra poco.');
+  expect(routeErrorText({ code: 'nope' }, 'en')).toBe('That did not go through. Try again in a moment.');
+  expect(routeErrorText({ code: 'toString' }, 'en')).toBe('That did not go through. Try again in a moment.');
 });
 
 test('a form with words of its own reads only a known route error code', () => {
@@ -36,7 +36,7 @@ test('a response body reads as its Site settings errors, else its route error', 
   expect(responseErrorText(taken, 'en')).toBe('Site address is already taken.');
   expect(responseErrorText(taken, 'it')).toBe('Indirizzo del sito: già in uso.');
   expect(responseErrorText({ error: { code: 'rateLimited' } }, 'en')).toBe('Too many attempts, try again in a minute.');
-  expect(responseErrorText(null, 'en')).toBe('Something went wrong.');
+  expect(responseErrorText(null, 'en')).toBe('That did not go through. Try again in a moment.');
 });
 
 test('Site settings errors name their field and problem in each language', () => {

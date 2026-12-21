@@ -115,7 +115,7 @@ test('login says so when no answer arrives', async () => {
   type('Password', 'whatever');
   vi.stubGlobal('fetch', () => Promise.reject(new TypeError('Failed to fetch')));
   submit('Log in');
-  expect(await screen.findByText(/Something went wrong/)).toBeTruthy();
+  expect(await screen.findByText(/That did not go through/)).toBeTruthy();
 });
 
 test('the login baby watches the email, covers its eyes for the password, and wakes when the field is left', () => {

@@ -104,6 +104,7 @@
   }
 }
 
+/* unslop-anything-ignore animate-layout: one short run on one small marker; transform cannot follow a container-relative path. */
 @keyframes ride {
   from {
     left: 0;
@@ -208,6 +209,7 @@
 }
 
 /* The marker follows the fixed-radius turn before crossing the responsive return row. */
+/* unslop-anything-ignore animate-layout */
 @keyframes discover {
   0% {
     left: 0;
